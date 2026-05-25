@@ -206,6 +206,13 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# InsureDoc AI runtime/build output
+backend/storage/
+frontend/node_modules/
+frontend/.npm-cache/
+frontend/dist/
+frontend/.env
+
 # PyPI configuration file
 .pypirc
 
